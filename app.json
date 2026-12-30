@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Günlük Takip",
+    "slug": "gunluk-takip",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0b6b6f",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.kisisel.gunluktakip",
+      "versionCode": 1,
+      "allowBackup": false
+    },
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}

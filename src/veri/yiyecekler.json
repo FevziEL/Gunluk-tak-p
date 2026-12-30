@@ -1,0 +1,1434 @@
+[
+ {
+  "id": "yumurta",
+  "ad": "Yumurta (haşlanmış)",
+  "aile": "Yumurta",
+  "cesit": "Haşlanmış",
+  "durum": "pismis",
+  "kcal100": 155.0,
+  "protein100": 12.58,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "173424",
+  "kaynakAd": "Egg, whole, cooked, hard-boiled",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "adet",
+    "gram": 50.0,
+    "kaynak": "USDA ölçüsü: large"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 2,
+  "varsayilanBirim": "adet"
+ },
+ {
+  "id": "yumurta-cig",
+  "ad": "Yumurta (çiğ)",
+  "aile": "Yumurta",
+  "cesit": "Çiğ",
+  "durum": "cig",
+  "kcal100": 143.0,
+  "protein100": 12.56,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "171287",
+  "kaynakAd": "Egg, whole, raw, fresh",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "adet",
+    "gram": 50.0,
+    "kaynak": "USDA ölçüsü: large"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 2,
+  "varsayilanBirim": "adet"
+ },
+ {
+  "id": "beyaz-peynir",
+  "ad": "Beyaz peynir",
+  "aile": "Beyaz peynir",
+  "cesit": null,
+  "durum": "hazir",
+  "kcal100": 265.0,
+  "protein100": 14.21,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "173420",
+  "kaynakAd": "Cheese, feta",
+  "not": "Yakın eşleşme: USDA kaydı feta. Ambalajındaki değer farklıysa düzelt.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "dilim",
+    "gram": 38.0,
+    "kaynak": "USDA ölçüsü: wedge"
+   },
+   {
+    "ad": "küp",
+    "gram": 17.0,
+    "kaynak": "USDA ölçüsü: cubic inch"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "dilim"
+ },
+ {
+  "id": "lor",
+  "ad": "Lor",
+  "aile": "Lor",
+  "cesit": null,
+  "durum": "hazir",
+  "kcal100": null,
+  "protein100": null,
+  "kaynak": "Ambalaj değeri bekleniyor",
+  "kaynakNo": null,
+  "kaynakAd": null,
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 100,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "zeytin-siyah",
+  "ad": "Zeytin (siyah)",
+  "aile": "Zeytin",
+  "cesit": "Siyah",
+  "durum": "hazir",
+  "kcal100": 116.0,
+  "protein100": 0.84,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "169094",
+  "kaynakAd": "Olives, ripe, canned (small-extra large)",
+  "not": "Yakın eşleşme: USDA kaydı konserve siyah zeytin. Sele zeytini daha yağlı olabilir.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "adet",
+    "gram": 4.4,
+    "kaynak": "USDA ölçüsü: large"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 5,
+  "varsayilanBirim": "adet"
+ },
+ {
+  "id": "zeytin-yesil",
+  "ad": "Zeytin (yeşil)",
+  "aile": "Zeytin",
+  "cesit": "Yeşil",
+  "durum": "hazir",
+  "kcal100": 145.0,
+  "protein100": 1.03,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "169096",
+  "kaynakAd": "Olives, pickled, canned or bottled, green",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "adet",
+    "gram": 2.7,
+    "kaynak": "USDA ölçüsü: olive"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 5,
+  "varsayilanBirim": "adet"
+ },
+ {
+  "id": "ekmek-tam-bugday",
+  "ad": "Tam buğday ekmeği",
+  "aile": "Tam buğday ekmeği",
+  "cesit": null,
+  "durum": "hazir",
+  "kcal100": 252.0,
+  "protein100": 12.45,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "172688",
+  "kaynakAd": "Bread, whole-wheat, commercially prepared",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "dilim",
+    "gram": 32.0,
+    "kaynak": "USDA ölçüsü: slice"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "dilim"
+ },
+ {
+  "id": "yogurt",
+  "ad": "Yoğurt (tam yağlı)",
+  "aile": "Yoğurt",
+  "cesit": null,
+  "durum": "hazir",
+  "kcal100": 61.0,
+  "protein100": 3.47,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "171284",
+  "kaynakAd": "Yogurt, plain, whole milk",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 15.5,
+    "kaynak": "USDA \"cup\" ağırlığından 15 ml için hesap"
+   },
+   {
+    "ad": "su bardağı",
+    "gram": 207.1,
+    "kaynak": "USDA \"cup\" ağırlığından 200 ml için hesap"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "su bardağı"
+ },
+ {
+  "id": "kefir-az-yagli",
+  "ad": "Kefir (az yağlı, sade)",
+  "aile": "Kefir",
+  "cesit": "Az yağlı",
+  "durum": "hazir",
+  "kcal100": 43.0,
+  "protein100": 3.79,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "170904",
+  "kaynakAd": "Kefir, lowfat, plain, LIFEWAY",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "su bardağı",
+    "gram": 205.4,
+    "kaynak": "USDA \"cup\" ağırlığından 200 ml için hesap"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "su bardağı"
+ },
+ {
+  "id": "kefir-tam-yagli",
+  "ad": "Kefir (tam yağlı)",
+  "aile": "Kefir",
+  "cesit": "Tam yağlı",
+  "durum": "hazir",
+  "kcal100": null,
+  "protein100": null,
+  "kaynak": "Ambalaj değeri bekleniyor",
+  "kaynakNo": null,
+  "kaynakAd": null,
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "su bardağı",
+    "gram": 205.4,
+    "kaynak": "USDA \"cup\" ağırlığından 200 ml için hesap"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "su bardağı"
+ },
+ {
+  "id": "elma",
+  "ad": "Elma",
+  "aile": "Meyve",
+  "cesit": "Elma",
+  "durum": "cig",
+  "kcal100": 52.0,
+  "protein100": 0.26,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "171688",
+  "kaynakAd": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "adet",
+    "gram": 182.0,
+    "kaynak": "USDA ölçüsü: medium"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "adet"
+ },
+ {
+  "id": "muz",
+  "ad": "Muz",
+  "aile": "Meyve",
+  "cesit": "Muz",
+  "durum": "cig",
+  "kcal100": 89.0,
+  "protein100": 1.09,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "173944",
+  "kaynakAd": "Bananas, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "adet",
+    "gram": 118.0,
+    "kaynak": "USDA ölçüsü: medium"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "adet"
+ },
+ {
+  "id": "portakal",
+  "ad": "Portakal",
+  "aile": "Meyve",
+  "cesit": "Portakal",
+  "durum": "cig",
+  "kcal100": 47.0,
+  "protein100": 0.94,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "169097",
+  "kaynakAd": "Oranges, raw, all commercial varieties",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "adet",
+    "gram": 131.0,
+    "kaynak": "USDA ölçüsü: fruit"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "adet"
+ },
+ {
+  "id": "mandalina",
+  "ad": "Mandalina",
+  "aile": "Meyve",
+  "cesit": "Mandalina",
+  "durum": "cig",
+  "kcal100": 53.0,
+  "protein100": 0.81,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "169105",
+  "kaynakAd": "Tangerines, (mandarin oranges), raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "adet",
+    "gram": 88.0,
+    "kaynak": "USDA ölçüsü: medium"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "adet"
+ },
+ {
+  "id": "armut",
+  "ad": "Armut",
+  "aile": "Meyve",
+  "cesit": "Armut",
+  "durum": "cig",
+  "kcal100": 57.0,
+  "protein100": 0.36,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "169118",
+  "kaynakAd": "Pears, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "adet",
+    "gram": 148.0,
+    "kaynak": "USDA ölçüsü: small"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "adet"
+ },
+ {
+  "id": "uzum",
+  "ad": "Üzüm",
+  "aile": "Meyve",
+  "cesit": "Üzüm",
+  "durum": "cig",
+  "kcal100": 69.0,
+  "protein100": 0.72,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "174683",
+  "kaynakAd": "Grapes, red or green (European type, such as Thompson seedless), raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "adet",
+    "gram": 4.9,
+    "kaynak": "USDA ölçüsü: grapes"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 10,
+  "varsayilanBirim": "adet"
+ },
+ {
+  "id": "cilek",
+  "ad": "Çilek",
+  "aile": "Meyve",
+  "cesit": "Çilek",
+  "durum": "cig",
+  "kcal100": 32.0,
+  "protein100": 0.67,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "167762",
+  "kaynakAd": "Strawberries, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "su bardağı",
+    "gram": 128.5,
+    "kaynak": "USDA \"cup\" ağırlığından 200 ml için hesap"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "su bardağı"
+ },
+ {
+  "id": "fistik-ezmesi-sade",
+  "ad": "Fıstık ezmesi (sade)",
+  "aile": "Fıstık ezmesi",
+  "cesit": "Sade",
+  "durum": "hazir",
+  "kcal100": 598.0,
+  "protein100": 22.21,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "172470",
+  "kaynakAd": "Peanut butter, smooth style, without salt",
+  "not": null,
+  "grup": "ezme",
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 16.0,
+    "kaynak": "USDA ölçüsü: 2 tbsp = 32 g fıstık ezmesi"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "fistik-ezmesi-balli",
+  "ad": "Fıstık ezmesi (ballı)",
+  "aile": "Fıstık ezmesi",
+  "cesit": "Ballı",
+  "durum": "hazir",
+  "kcal100": null,
+  "protein100": null,
+  "kaynak": "Ambalaj değeri bekleniyor",
+  "kaynakNo": null,
+  "kaynakAd": null,
+  "not": null,
+  "grup": "ezme",
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 16.0,
+    "kaynak": "USDA ölçüsü: 2 tbsp = 32 g fıstık ezmesi"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "fistik-ezmesi-hurmali",
+  "ad": "Fıstık ezmesi (hurmalı)",
+  "aile": "Fıstık ezmesi",
+  "cesit": "Hurmalı",
+  "durum": "hazir",
+  "kcal100": null,
+  "protein100": null,
+  "kaynak": "Ambalaj değeri bekleniyor",
+  "kaynakNo": null,
+  "kaynakAd": null,
+  "not": null,
+  "grup": "ezme",
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 16.0,
+    "kaynak": "USDA ölçüsü: 2 tbsp = 32 g fıstık ezmesi"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "findik-ezmesi-sade",
+  "ad": "Fındık ezmesi (sade)",
+  "aile": "Fındık ezmesi",
+  "cesit": "Sade",
+  "durum": "hazir",
+  "kcal100": 628.0,
+  "protein100": 14.95,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "170581",
+  "kaynakAd": "Nuts, hazelnuts or filberts",
+  "not": "Yakın eşleşme: fındığın kendi değeri. Yalnızca %100 fındıktan yapılan ezme için uygun.",
+  "grup": "ezme",
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 16.0,
+    "kaynak": "USDA ölçüsü: 2 tbsp = 32 g fıstık ezmesi"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "findik-ezmesi-balli",
+  "ad": "Fındık ezmesi (ballı)",
+  "aile": "Fındık ezmesi",
+  "cesit": "Ballı",
+  "durum": "hazir",
+  "kcal100": null,
+  "protein100": null,
+  "kaynak": "Ambalaj değeri bekleniyor",
+  "kaynakNo": null,
+  "kaynakAd": null,
+  "not": null,
+  "grup": "ezme",
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 16.0,
+    "kaynak": "USDA ölçüsü: 2 tbsp = 32 g fıstık ezmesi"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "findik-ezmesi-hurmali",
+  "ad": "Fındık ezmesi (hurmalı)",
+  "aile": "Fındık ezmesi",
+  "cesit": "Hurmalı",
+  "durum": "hazir",
+  "kcal100": null,
+  "protein100": null,
+  "kaynak": "Ambalaj değeri bekleniyor",
+  "kaynakNo": null,
+  "kaynakAd": null,
+  "not": null,
+  "grup": "ezme",
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 16.0,
+    "kaynak": "USDA ölçüsü: 2 tbsp = 32 g fıstık ezmesi"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "tavuk-gogus",
+  "ad": "Tavuk göğsü (pişmiş)",
+  "aile": "Tavuk göğsü",
+  "cesit": "Pişmiş",
+  "durum": "pismis",
+  "kcal100": 165.0,
+  "protein100": 31.02,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "171477",
+  "kaynakAd": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "tavuk-gogus-cig",
+  "ad": "Tavuk göğsü (çiğ)",
+  "aile": "Tavuk göğsü",
+  "cesit": "Çiğ",
+  "durum": "cig",
+  "kcal100": 120.0,
+  "protein100": 22.5,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "171077",
+  "kaynakAd": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "tavuk-but",
+  "ad": "Tavuk but, derisiz (pişmiş)",
+  "aile": "Tavuk but",
+  "cesit": "Pişmiş",
+  "durum": "pismis",
+  "kcal100": 179.0,
+  "protein100": 24.76,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "172388",
+  "kaynakAd": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 100,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "tavuk-but-cig",
+  "ad": "Tavuk but, derisiz (çiğ)",
+  "aile": "Tavuk but",
+  "cesit": "Çiğ",
+  "durum": "cig",
+  "kcal100": 121.0,
+  "protein100": 19.66,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "173627",
+  "kaynakAd": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 100,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "somon",
+  "ad": "Somon (pişmiş)",
+  "aile": "Somon",
+  "cesit": "Pişmiş",
+  "durum": "pismis",
+  "kcal100": 206.0,
+  "protein100": 22.1,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "175168",
+  "kaynakAd": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "somon-cig",
+  "ad": "Somon (çiğ)",
+  "aile": "Somon",
+  "cesit": "Çiğ",
+  "durum": "cig",
+  "kcal100": 208.0,
+  "protein100": 20.42,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "175167",
+  "kaynakAd": "Fish, salmon, Atlantic, farmed, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "alabalik",
+  "ad": "Alabalık (pişmiş)",
+  "aile": "Alabalık",
+  "cesit": "Pişmiş",
+  "durum": "pismis",
+  "kcal100": 168.0,
+  "protein100": 23.8,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "173718",
+  "kaynakAd": "Fish, trout, rainbow, farmed, cooked, dry heat",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "alabalik-cig",
+  "ad": "Alabalık (çiğ)",
+  "aile": "Alabalık",
+  "cesit": "Çiğ",
+  "durum": "cig",
+  "kcal100": 141.0,
+  "protein100": 19.94,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "173717",
+  "kaynakAd": "Fish, trout, rainbow, farmed, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "levrek",
+  "ad": "Levrek (pişmiş)",
+  "aile": "Levrek",
+  "cesit": "Pişmiş",
+  "durum": "pismis",
+  "kcal100": 124.0,
+  "protein100": 23.63,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "173694",
+  "kaynakAd": "Fish, sea bass, mixed species, cooked, dry heat",
+  "not": "Yakın eşleşme: USDA kaydı farklı levrek türlerinin karışımı.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "levrek-cig",
+  "ad": "Levrek (çiğ)",
+  "aile": "Levrek",
+  "cesit": "Çiğ",
+  "durum": "cig",
+  "kcal100": 97.0,
+  "protein100": 18.43,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "175142",
+  "kaynakAd": "Fish, sea bass, mixed species, raw",
+  "not": "Yakın eşleşme: USDA kaydı farklı levrek türlerinin karışımı.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "hamsi-cig",
+  "ad": "Hamsi (çiğ)",
+  "aile": "Hamsi",
+  "cesit": "Çiğ",
+  "durum": "cig",
+  "kcal100": 131.0,
+  "protein100": 20.35,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "174182",
+  "kaynakAd": "Fish, anchovy, european, raw",
+  "not": "Çiğ ağırlık. Kızartma yağını ayrıca ekle.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "kiyma",
+  "ad": "Dana kıyma, %10 yağlı (pişmiş)",
+  "aile": "Kıyma",
+  "cesit": "Pişmiş",
+  "durum": "pismis",
+  "kcal100": 217.0,
+  "protein100": 26.11,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "174031",
+  "kaynakAd": "Beef, ground, 90% lean meat / 10% fat, patty, cooked, broiled",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 100,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "kiyma-cig",
+  "ad": "Dana kıyma, %10 yağlı (çiğ)",
+  "aile": "Kıyma",
+  "cesit": "Çiğ",
+  "durum": "cig",
+  "kcal100": 176.0,
+  "protein100": 20.0,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "174030",
+  "kaynakAd": "Beef, ground, 90% lean meat / 10% fat, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 100,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "biftek",
+  "ad": "Dana biftek, yağsız (pişmiş)",
+  "aile": "Dana biftek",
+  "cesit": "Pişmiş",
+  "durum": "pismis",
+  "kcal100": 178.0,
+  "protein100": 29.42,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "174054",
+  "kaynakAd": "Beef, top sirloin, steak, separable lean only, trimmed to 1/8\" fat, all grades, cooked, broiled",
+  "not": "Yakın eşleşme: USDA kaydı sığır üst sırt (top sirloin).",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "biftek-cig",
+  "ad": "Dana biftek, yağsız (çiğ)",
+  "aile": "Dana biftek",
+  "cesit": "Çiğ",
+  "durum": "cig",
+  "kcal100": 131.0,
+  "protein100": 22.09,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "174055",
+  "kaynakAd": "Beef, top sirloin, steak, separable lean only, trimmed to 1/8\" fat, all grades, raw",
+  "not": "Yakın eşleşme: USDA kaydı sığır üst sırt (top sirloin).",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "kusbasi",
+  "ad": "Dana kuşbaşı (pişmiş)",
+  "aile": "Dana kuşbaşı",
+  "cesit": "Pişmiş",
+  "durum": "pismis",
+  "kcal100": 191.0,
+  "protein100": 32.41,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "171203",
+  "kaynakAd": "Beef, chuck for stew, separable lean and fat, all grades, cooked, braised",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 100,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "kusbasi-cig",
+  "ad": "Dana kuşbaşı (çiğ)",
+  "aile": "Dana kuşbaşı",
+  "cesit": "Çiğ",
+  "durum": "cig",
+  "kcal100": 128.0,
+  "protein100": 21.75,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "171206",
+  "kaynakAd": "Beef, chuck for stew, separable lean and fat, all grades, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 100,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "mercimek",
+  "ad": "Mercimek (haşlanmış)",
+  "aile": "Mercimek",
+  "cesit": "Haşlanmış",
+  "durum": "pismis",
+  "kcal100": 116.0,
+  "protein100": 9.02,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "172421",
+  "kaynakAd": "Lentils, mature seeds, cooked, boiled, without salt",
+  "not": "Silme kaşık. Yağsız, sade haşlanmış. Kullandığın yağı ayrıca ekle.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 12.3,
+    "kaynak": "USDA ölçüsü: tbsp"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 6,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "mercimek-kuru",
+  "ad": "Mercimek (kuru)",
+  "aile": "Mercimek",
+  "cesit": "Kuru",
+  "durum": "cig",
+  "kcal100": 352.0,
+  "protein100": 24.63,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "172420",
+  "kaynakAd": "Lentils, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 12.0,
+    "kaynak": "USDA ölçüsü: tablespoon"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 50,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "kuru-fasulye",
+  "ad": "Kuru fasulye (haşlanmış)",
+  "aile": "Kuru fasulye",
+  "cesit": "Haşlanmış",
+  "durum": "pismis",
+  "kcal100": 139.0,
+  "protein100": 9.73,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "175203",
+  "kaynakAd": "Beans, white, mature seeds, cooked, boiled, without salt",
+  "not": "Silme kaşık. Yağsız, sade haşlanmış. Kullandığın yağı ayrıca ekle.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 11.2,
+    "kaynak": "USDA ölçüsü: tbsp"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 6,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "kuru-fasulye-kuru",
+  "ad": "Kuru fasulye (kuru)",
+  "aile": "Kuru fasulye",
+  "cesit": "Kuru",
+  "durum": "cig",
+  "kcal100": 333.0,
+  "protein100": 23.36,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "175202",
+  "kaynakAd": "Beans, white, mature seeds, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 12.6,
+    "kaynak": "USDA ölçüsü: tbsp"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 50,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "nohut",
+  "ad": "Nohut (haşlanmış)",
+  "aile": "Nohut",
+  "cesit": "Haşlanmış",
+  "durum": "pismis",
+  "kcal100": 164.0,
+  "protein100": 8.86,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "173757",
+  "kaynakAd": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+  "not": "Silme kaşık. Yağsız, sade haşlanmış. Kullandığın yağı ayrıca ekle.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 10.4,
+    "kaynak": "USDA \"cup\" ağırlığından 15 ml için hesap"
+   },
+   {
+    "ad": "su bardağı",
+    "gram": 138.6,
+    "kaynak": "USDA \"cup\" ağırlığından 200 ml için hesap"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 6,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "nohut-kuru",
+  "ad": "Nohut (kuru)",
+  "aile": "Nohut",
+  "cesit": "Kuru",
+  "durum": "cig",
+  "kcal100": 378.0,
+  "protein100": 20.47,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "173756",
+  "kaynakAd": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 50,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "makarna",
+  "ad": "Makarna (pişmiş)",
+  "aile": "Makarna",
+  "cesit": "Pişmiş",
+  "durum": "pismis",
+  "kcal100": 158.0,
+  "protein100": 5.8,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "168928",
+  "kaynakAd": "Pasta, cooked, unenriched, without added salt",
+  "not": "Silme kaşık. Yağsız, sade haşlanmış. Kullandığın yağı ayrıca ekle.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 6.8,
+    "kaynak": "USDA \"cup\" ağırlığından 15 ml için hesap"
+   },
+   {
+    "ad": "su bardağı",
+    "gram": 90.5,
+    "kaynak": "USDA \"cup\" ağırlığından 200 ml için hesap"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 6,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "makarna-kuru",
+  "ad": "Makarna (kuru)",
+  "aile": "Makarna",
+  "cesit": "Kuru",
+  "durum": "cig",
+  "kcal100": 371.0,
+  "protein100": 13.04,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "168927",
+  "kaynakAd": "Pasta, dry, unenriched",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 50,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "pirinc-pilavi",
+  "ad": "Pirinç pilavı (pişmiş)",
+  "aile": "Pirinç pilavı",
+  "cesit": "Pişmiş",
+  "durum": "pismis",
+  "kcal100": 130.0,
+  "protein100": 2.38,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "168880",
+  "kaynakAd": "Rice, white, medium-grain, enriched, cooked",
+  "not": "Silme kaşık. Yağsız, sade haşlanmış. Kullandığın yağı ayrıca ekle.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 11.8,
+    "kaynak": "USDA \"cup\" ağırlığından 15 ml için hesap"
+   },
+   {
+    "ad": "su bardağı",
+    "gram": 157.2,
+    "kaynak": "USDA \"cup\" ağırlığından 200 ml için hesap"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 6,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "pirinc-pilavi-kuru",
+  "ad": "Pirinç pilavı (çiğ pirinç)",
+  "aile": "Pirinç pilavı",
+  "cesit": "Kuru",
+  "durum": "cig",
+  "kcal100": 360.0,
+  "protein100": 6.61,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "169760",
+  "kaynakAd": "Rice, white, medium-grain, raw, unenriched",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 50,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "bulgur",
+  "ad": "Bulgur (pişmiş)",
+  "aile": "Bulgur",
+  "cesit": "Pişmiş",
+  "durum": "pismis",
+  "kcal100": 83.0,
+  "protein100": 3.08,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "170287",
+  "kaynakAd": "Bulgur, cooked",
+  "not": "Silme kaşık. Yağsız, sade haşlanmış. Kullandığın yağı ayrıca ekle.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 11.5,
+    "kaynak": "USDA \"cup\" ağırlığından 15 ml için hesap"
+   },
+   {
+    "ad": "su bardağı",
+    "gram": 153.9,
+    "kaynak": "USDA \"cup\" ağırlığından 200 ml için hesap"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 6,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "bulgur-kuru",
+  "ad": "Bulgur (kuru)",
+  "aile": "Bulgur",
+  "cesit": "Kuru",
+  "durum": "cig",
+  "kcal100": 342.0,
+  "protein100": 12.29,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "170688",
+  "kaynakAd": "Bulgur, dry",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 50,
+  "varsayilanBirim": "gram"
+ },
+ {
+  "id": "zeytinyagi",
+  "ad": "Zeytinyağı",
+  "aile": "Zeytinyağı",
+  "cesit": null,
+  "durum": "hazir",
+  "kcal100": 884.0,
+  "protein100": 0.0,
+  "kaynak": "USDA FoodData Central",
+  "kaynakNo": "171413",
+  "kaynakAd": "Oil, olive, salad or cooking",
+  "not": null,
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "yemek kaşığı",
+    "gram": 13.5,
+    "kaynak": "USDA ölçüsü: tablespoon"
+   },
+   {
+    "ad": "çay kaşığı",
+    "gram": 4.5,
+    "kaynak": "USDA ölçüsü: tsp"
+   },
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 1,
+  "varsayilanBirim": "yemek kaşığı"
+ },
+ {
+  "id": "salata",
+  "ad": "Mevsim salata (yağsız)",
+  "aile": "Salata",
+  "cesit": null,
+  "durum": "cig",
+  "kcal100": 16.67,
+  "protein100": 0.92,
+  "kaynak": "USDA FoodData Central (hesap)",
+  "kaynakNo": "170457 + 168409 + 169247",
+  "kaynakAd": "Domates, salatalık ve marulun eşit ağırlıkta ortalaması",
+  "not": "Yağını ayrıca ekle.",
+  "grup": null,
+  "birimler": [
+   {
+    "ad": "gram",
+    "gram": 1,
+    "kaynak": ""
+   }
+  ],
+  "varsayilanMiktar": 150,
+  "varsayilanBirim": "gram"
+ }
+]
