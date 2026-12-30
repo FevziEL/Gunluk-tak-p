@@ -67,7 +67,8 @@ export function YemekEkle({ ogun, kapat, duzenle }: { ogun: Ogun; kapat: () => v
 
   return (
     <View style={S.ekran}>
-      <ScrollView contentContainerStyle={S.ic} keyboardShouldPersistTaps="handled">
+      {/* flex: 1 şart: liste yalnızca alttaki panelden kalan yeri alır, paneli sıkıştırmaz. */}
+      <ScrollView style={{ flex: 1 }} contentContainerStyle={S.ic} keyboardShouldPersistTaps="handled">
         <View style={S.satir}>
           <View style={{ flex: 1 }}>
             <Text style={S.baslik}>{o.ekle}</Text>
